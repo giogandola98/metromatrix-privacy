@@ -4,7 +4,7 @@
 **Developer and data controller:** g-developer
 **Contact:** g98developer@gmail.com
 
-This policy covers the TuneMatrix app (`com.giogandola.tunematrix`).
+This policy covers the TuneMatrix app (Android: `com.gdeveloper.tunematrix`).
 
 ## Summary
 
@@ -42,7 +42,7 @@ Changes to this policy will be published on this page with a new effective date.
 **Sviluppatore e titolare del trattamento:** g-developer
 **Contatto:** g98developer@gmail.com
 
-Questa informativa riguarda l'app TuneMatrix (`com.giogandola.tunematrix`).
+Questa informativa riguarda l'app TuneMatrix (Android: `com.gdeveloper.tunematrix`).
 
 ## In breve
 
