@@ -1,30 +1,32 @@
 # MetroMatrix Studio – Privacy Policy
 
-**Effective date:** 28 December 2026
+**Effective date:** 30 December 2026
 **Developer and data controller:** g-developer
 **Contact:** g98developer@gmail.com
 
-This policy covers the MetroMatrix Studio app for macOS (`com.gdeveloper.metromatrix.studio`).
+This policy covers the MetroMatrix Studio app for macOS, iPad and Android tablets (`com.gdeveloper.metromatrix.studio`).
 
 ## Summary
 
-MetroMatrix Studio has no accounts, no advertising and no analytics. It sends no data to the developer. Your music projects stay on your computer unless you choose to share them.
+MetroMatrix Studio has no accounts, no advertising and no analytics. It sends no data to the developer. Your music projects stay on your device unless you choose to share them.
 
-## Data stored on your computer
+## Data stored on your device
 
-The app keeps the sounds you import in its private storage. Projects are saved only where you choose to export them. If you back up your computer, for example with Time Machine, the backup may include these files.
+The app keeps the sounds you import in its private storage. On iPad and Android tablets it also keeps a draft of the open project there, so that your work is still there when you come back. Projects are saved elsewhere only where you choose to export them. If you back up your device, for example with Time Machine, iCloud or Android's own backup, the backup may include these files.
 
 ## Files you open or export
 
-The app reads only the files you select and writes only the files you export.
+The app reads only the files you select, or that you open with it from another app, and writes only the files you export.
 
 ## Send to phone
 
 When you choose "Send to phone", the app makes the open project available on your local network for one download, for at most two minutes, at an address that contains a random code. Whoever scans the QR code or knows the address in that time can download the project. This transfer uses HTTP and is not encrypted, so use a network you trust. Nothing is sent over the internet.
 
+On iPad and Android tablets you can also share the project with another app that you choose from the system's share sheet. What that app does with it is covered by its own privacy policy.
+
 ## Retention and deletion
 
-Data stays on your computer until you delete it or remove the app and its data.
+Data stays on your device until you delete it or remove the app and its data.
 
 ## Children
 
